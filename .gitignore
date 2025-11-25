@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+artifacts/
+cache/
+fhevmTemp/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Hardhat
+coverage/
+coverage.json
+typechain/
+typechain-types/
+
+# Vercel (keep .vercel for deployment config)
+# .vercel
+
+# Testing
+.nyc_output
+
+# Misc
+*.tsbuildinfo
